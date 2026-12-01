@@ -1,5 +1,0 @@
-{
-  "env": { "node": true },
-  "ignorePatterns": ["**/dist/**"],
-  "rules": { "typescript/no-floating-promises": "error" }
-}
