@@ -1,0 +1,7 @@
+{
+  "extends": "@innogram/tsconfig/nest.json",
+  "compilerOptions": {
+    "noEmit": true
+  },
+  "include": ["src/**/*"]
+}

@@ -1,4 +1,8 @@
 {
   "name": "@innogram/tsconfig",
-  "private": true
+  "private": true,
+  "exports": {
+    "./nest.json": "./nest.json",
+    "./*": "./*.json"
+  }
 }
